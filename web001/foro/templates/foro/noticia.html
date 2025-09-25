@@ -1,0 +1,19 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block bgr %}
+{% static 'core/assets/img/post-bg.jpg' %}
+{% endblock %}
+{% block content %}
+<div class="row gx-4 gx-lg-5 justify-content-center">
+<h1>Noticias</h1>
+<hr>
+{% for n in noticia %}
+<p>
+    {{ n.titulo  }}
+</p>
+<p> {{ n.detalle  }}   </p>
+<hr>
+{% endfor %}
+</div>
+
+{% endblock %}
